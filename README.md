@@ -145,3 +145,20 @@ Code0 VS Code Extension assisted with three documented development activities:
 3. React frontend and backend API integration.
 
 Detailed activity descriptions and independent verification notes are available in [Code0 AI Usage Documentation](docs/AI_USAGE.md).
+
+## Application Screenshots
+
+### Student Dashboard
+![Student Dashboard](docs/screenshots/overview.png)
+
+### Browse Items
+![Browse Items](docs/screenshots/browse-items.png)
+
+### Report Lost Item
+![Report Lost](docs/screenshots/report-lost.png)
+
+### Report Found Item
+![Report Found](docs/screenshots/report-found.png)
+
+### My Reports
+![My Reports](docs/screenshots/my-reports.png)
