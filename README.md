@@ -162,3 +162,17 @@ Detailed activity descriptions and independent verification notes are available 
 
 ### My Reports
 ![My Reports](docs/screenshots/my-reports.png)
+
+## Testing and Build Verification
+
+### Backend Tests
+- Command: `npm --prefix backend test`
+- Total tests: 11
+- Passed: 11
+- Failed: 0
+
+### Frontend Production Build
+- Command: `npm run build`
+- Build tool: Vite
+- Modules transformed: 45
+- Result: Successful
